@@ -1,6 +1,6 @@
 ---
 title: "Privacy policy"
-description: "How Hyperfocus Health collects, stores and shares your personal and health information, who we share it with, and how to see, correct or complain."
+description: "How Shamrock ADHD collects, stores and shares your personal and health information, who we share it with, and how to see, correct or complain."
 heading: "Privacy policy"
 readingTime: "6 min read"
 draft: true
@@ -14,7 +14,7 @@ Last updated: {legal.lastUpdated}.
 
 ## Who we are
 
-Hyperfocus Health is an adult ADHD service run by Dr Sam Thomas, specialist GP. The business is {legalEntity}.
+Shamrock ADHD is an adult ADHD service run by Dr Sam Thomas, specialist GP. The business is {legalEntity}.
 
 We're covered by the Privacy Act 1988 and the Australian Privacy Principles. This policy explains how we follow them.
 

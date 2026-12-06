@@ -1,6 +1,6 @@
 ---
 title: "Cancellations and refunds"
-description: "How to change or cancel an appointment with Hyperfocus Health, and what happens with your fee if the service isn't right for you."
+description: "How to change or cancel an appointment with Shamrock ADHD, and what happens with your fee if the service isn't right for you."
 heading: "Cancellations and refunds"
 readingTime: "2 min read"
 shortVersion:

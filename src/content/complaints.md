@@ -1,6 +1,6 @@
 ---
 title: "Complaints"
-description: "How to make a complaint to Hyperfocus Health, how quickly we reply, and where to go next: the Office of the Health Ombudsman, the OAIC and Ahpra."
+description: "How to make a complaint to Shamrock ADHD, how quickly we reply, and where to go next: the Office of the Health Ombudsman, the OAIC and Ahpra."
 heading: "Complaints"
 readingTime: "2 min read"
 draft: true

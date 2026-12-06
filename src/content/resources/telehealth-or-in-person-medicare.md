@@ -89,13 +89,13 @@ A telehealth service hasn't seen a new patient face to face. So the 12-month rul
 
 That means the appointment usually can't be claimed through Medicare. Instead, you pay a private fee with no rebate.
 
-Hyperfocus Health video and phone appointments have no Medicare rebate for new patients. You can see every cost on our [prices](/pricing) page.
+Shamrock ADHD video and phone appointments have no Medicare rebate for new patients. You can see every cost on our [prices](/pricing) page.
 
 ## What changes if you're seen in person
 
 The 12-month rule is about telehealth [3]. A face-to-face GP visit isn't affected by it. So a Medicare rebate can apply to an in-person appointment in the usual way [1].
 
-Hyperfocus Health also sees people in person at Cannonvale Medical Centre. The fees are the same, and a Medicare rebate may apply. After an in-person visit there, later video and phone appointments with the practice may also attract a rebate for 12 months [3].
+Shamrock ADHD also sees people in person at Cannonvale Medical Centre. The fees are the same, and a Medicare rebate may apply. After an in-person visit there, later video and phone appointments with the practice may also attract a rebate for 12 months [3].
 
 ## GP chronic condition management plans
 

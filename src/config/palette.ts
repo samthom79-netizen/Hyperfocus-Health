@@ -1,5 +1,5 @@
 /**
- * Brand palette. Teal and mint were sampled from public/images/logo.png
+ * Brand palette. Teal and mint were sampled from the original logo and are now the Shamrock ADHD brand colours (src/assets/brand/logo-icon.svg)
  * with scripts/sample-logo-colours.mjs (wordmark fills: #08343F, #13C999).
  *
  * These hex values are mirrored in the @theme block of src/styles/global.css.
@@ -9,11 +9,11 @@
 import type { Use } from '../lib/contrast';
 
 export const palette = {
-  /** Dark teal from the "Hyperfocus" wordmark. Headings, primary buttons, links. */
+  /** Dark teal from the "Shamrock" wordmark. Headings, primary buttons, links. */
   primary: '#08343F',
   /** Hover state for primary buttons (slightly lighter so the change is visible). */
   primaryHover: '#155463',
-  /** Mint from the "Health" wordmark. Shapes, icons, step circles, large text on teal only. */
+  /** Mint from the "ADHD" wordmark and the shamrock leaves. Shapes, icons, step circles, large text on teal only. */
   accent: '#13C999',
   /** Darker mint that passes AA for normal-size text on light backgrounds. */
   accentInk: '#06765A',

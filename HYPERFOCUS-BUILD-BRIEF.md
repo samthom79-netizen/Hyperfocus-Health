@@ -1,7 +1,7 @@
 # HYPERFOCUS HEALTH – MASTER BUILD BRIEF FOR CLAUDE CODE
 Version: 30 Oct 2026. Owner: Dr Sam Thomas.
 
-This one file holds everything needed to build the Hyperfocus Health website: the service brief, decisions made so far, the doctor bio and photos, and the 12 build prompts in order.
+This one file holds everything needed to build the Shamrock ADHD website: the service brief, decisions made so far, the doctor bio and photos, and the 12 build prompts in order.
 
 **Precedence rule for Claude Code:** if anything in this file conflicts, Part 4 (the build prompts, including the CLAUDE.md rules in Prompt 1) wins. Never invent clinical facts, credentials, prices, wait times or reviews: use [TODO: ...] and list them for Sam.
 
@@ -39,8 +39,9 @@ Don't use `max`: Claude Code's own docs say it shows diminishing returns and can
 - ADHD training: BeyondGP Medical Education adult ADHD units [TODO: which units completed, and year].
 
 ### Brand
-- Name: Hyperfocus Health (shortlist alternative: Refocus ADHD). [TODO: IP Australia trademark search; .com.au domain needs the operating entity's ABN.]
-- Logo: two chunky curved arrows forming a circle around a solid mint centre dot (upper-left arrow dark teal, lower-right arrow mint), wordmark "Hyperfocus Health" in bold geometric sans: "Hyperfocus" dark teal (approx #0D3640), "Health" mint (approx #1CC99B).
+- Name: Shamrock ADHD (shortlist alternative: Refocus ADHD). [TODO: IP Australia trademark search; .com.au domain needs the operating entity's ABN.]
+- Logo (6 Dec 2026): three heart-shaped mint leaves on a dark teal stem (src/assets/brand/logo-icon.svg), wordmark "Shamrock ADHD" in Plus Jakarta Sans ExtraBold: "Shamrock" dark teal #08343F, "ADHD" mint #13C999. Old Hyperfocus Health arrows logo retired.
+- Domain: shamrockadhd.com (Sam, 6 Dec 2026).
 
 ### Service scope
 - Queensland residents only, adults 18+, uncomplicated adult ADHD. Patients must be in Queensland for their consults.
@@ -180,7 +181,7 @@ Only the first three block the build; everything else can sit as a placeholder u
 
 | Item | Blocks | Where it stands |
 | --- | --- | --- |
-| Brand name final + IP Australia trademark search | Prompt 1 | Logo chosen (Hyperfocus Health); search not done |
+| Brand name final + IP Australia trademark search | Prompt 1 | Logo chosen (Shamrock ADHD); search not done |
 | Logo as SVG or 2000 px transparent PNG | Prompt 2 | Higgsfield PNG only |
 | Original photo files, not screenshots | Prompt 6 | Scrubs photo usable now; shoot needed |
 | Operating entity + ABN (JIC Global isn't a health company) | .com.au domain, Stripe, privacy policy | Open |
@@ -228,7 +229,7 @@ If you go back to Lovable: the prompts mostly carry over, but Lovable builds a J
 Sets a pre-rendered static stack and writes the rulebook every later prompt follows. It is the longest prompt; the rest stay short because this exists.
 
 ```text
-You are building the public website for Hyperfocus Health, a Queensland-only adult ADHD telehealth service run by one doctor, Dr Sam Thomas. I have no coding experience. Whenever I must do something myself, give me numbered click-by-click steps. If you don't know a third-party product's current screens, say so instead of guessing.
+You are building the public website for Shamrock ADHD, a Queensland-only adult ADHD telehealth service run by one doctor, Dr Sam Thomas. I have no coding experience. Whenever I must do something myself, give me numbered click-by-click steps. If you don't know a third-party product's current screens, say so instead of guessing.
 
 STEP 1: CREATE THE PROJECT
 - Astro (latest stable), TypeScript, Tailwind CSS. Static output: every page pre-rendered to HTML at build time. React islands only for interactive parts (eligibility checker, accordions).
@@ -540,7 +541,7 @@ Read CLAUDE.md first. Prepare the website side of the AI phone receptionist and 
 2. docs/receptionist/knowledge-base.md
    Generate it from the site's own content files (pricing, how it works, FAQ, about, cancellations) so the website and the phone agent never disagree. Header: date generated, plus the rule 'regenerate after any site copy change'.
 3. docs/receptionist/system-prompt.md with these rules:
-   - Opening: 'Hi, you've reached Hyperfocus Health. I'm an AI assistant. This call may be recorded so the team can follow up. If this is an emergency, hang up and call 000.'
+   - Opening: 'Hi, you've reached Shamrock ADHD. I'm an AI assistant. This call may be recorded so the team can follow up. If this is an emergency, hang up and call 000.'
    - Answers only from the knowledge base. If the answer isn't there: 'I don't know that one, so I'll take a message for the team.'
    - Never discusses medicines, doses, side effects, test results, diagnoses, or whether a caller is eligible. Redirects to the 60-second check or a message.
    - Never compares us with other clinics; states our own prices only.

@@ -1,6 +1,6 @@
 ---
 title: "Collection notice"
-description: "A short notice about what personal and health information Hyperfocus Health collects when you call, book or do your pre-assessment form, and why."
+description: "A short notice about what personal and health information Shamrock ADHD collects when you call, book or do your pre-assessment form, and why."
 heading: "Collection notice"
 readingTime: "1 min read"
 draft: true
@@ -12,7 +12,7 @@ shortVersion:
 
 ## Who we are
 
-Hyperfocus Health, run by Dr Sam Thomas, specialist GP ({legalEntity}). Contact: {contact.email}.
+Shamrock ADHD, run by Dr Sam Thomas, specialist GP ({legalEntity}). Contact: {contact.email}.
 
 ## What we collect, and why
 

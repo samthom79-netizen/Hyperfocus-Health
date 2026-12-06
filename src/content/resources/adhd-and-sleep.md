@@ -118,4 +118,4 @@ If needed, your GP can refer you to a sleep specialist for diagnosis and treatme
 
 Thinking about an ADHD assessment? Jot down your sleep for a week or two first. Note when you go to bed, when you wake, and when you have caffeine.
 
-At Hyperfocus Health, care after diagnosis covers sleep and daily routines, not just the diagnosis itself. See [how it works](/how-it-works), or browse [common questions](/faq).
+At Shamrock ADHD, care after diagnosis covers sleep and daily routines, not just the diagnosis itself. See [how it works](/how-it-works), or browse [common questions](/faq).

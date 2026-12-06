@@ -133,4 +133,4 @@ Start by raising it with your manager or a contact person at work [1]. If that d
 
 The Fair Work Commission can help with disputes about flexible work requests [6]. Legal advice or your union may also help [1].
 
-At Hyperfocus Health, care can include workplace strategies as part of your plan. See [how it works](/how-it-works) or [common questions](/faq).
+At Shamrock ADHD, care can include workplace strategies as part of your plan. See [how it works](/how-it-works) or [common questions](/faq).

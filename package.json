@@ -1,9 +1,9 @@
 {
-  "name": "hyperfocus-health",
+  "name": "shamrock-adhd",
   "type": "module",
   "version": "0.1.0",
   "private": true,
-  "description": "Public website for Hyperfocus Health: adult ADHD assessment and care by video for Queensland adults.",
+  "description": "Public website for Shamrock ADHD: adult ADHD assessment and care by video for Queensland adults.",
   "scripts": {
     "dev": "astro dev --host",
     "build": "astro build && node scripts/compliance-check.ts",

@@ -1,6 +1,6 @@
 ---
 title: "Accessibility"
-description: "How the Hyperfocus Health website is built to be easy to use, including for people with ADHD, and how to tell us about a barrier."
+description: "How the Shamrock ADHD website is built to be easy to use, including for people with ADHD, and how to tell us about a barrier."
 heading: "Accessibility"
 readingTime: "2 min read"
 draft: true

@@ -3,7 +3,7 @@
 # Rule: one clear total to diagnosis, every other likely cost on the same page.
 
 title: "Adult ADHD assessment prices"
-description: "What an adult ADHD assessment with Hyperfocus Health costs, including reviews and a typical first 3 months. No hidden fees."
+description: "What an adult ADHD assessment with Shamrock ADHD costs, including reviews and a typical first 3 months. No hidden fees."
 heading: "What it costs"
 readingTime: "2 min read"
 shortVersion:

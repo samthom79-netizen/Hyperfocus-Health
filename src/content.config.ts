@@ -156,7 +156,7 @@ const faq = defineCollection({
   }),
 });
 
-/** Titles must fit Google's ~60 characters including ' | Hyperfocus Health' (Base drops the suffix if needed). */
+/** Titles must fit Google's ~60 characters including ' | Shamrock ADHD' (Base drops the suffix if needed). */
 const seoTitle = z.string().max(60, 'Titles must be 60 characters or fewer');
 const seoDescription = z.string().max(155, 'Meta descriptions must be 155 characters or fewer');
 const threeBullets = z.array(z.string()).length(3);

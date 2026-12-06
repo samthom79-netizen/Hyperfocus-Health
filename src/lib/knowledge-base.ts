@@ -178,7 +178,7 @@ export function buildKnowledgeBase(generatedOn: string): string {
   );
 
   const header = [
-    '# Hyperfocus Health: receptionist knowledge base',
+    '# Shamrock ADHD: receptionist knowledge base',
     '',
     `Generated: ${generatedOn}`,
     '',

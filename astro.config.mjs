@@ -10,7 +10,7 @@ import { site } from './src/config/site.ts';
 // Static output: every page is pre-rendered to HTML at build time.
 // React is used only for interactive islands (eligibility checker).
 export default defineConfig({
-  // TODO: replace with the real domain once registered (needed for sitemap + canonical URLs)
+  // Real domain (sitemap + canonical URLs) lives in site.url.
   site: site.url,
   output: 'static',
   // One URL per page: /pricing, never /pricing/ (canonical tags and sitemap match).

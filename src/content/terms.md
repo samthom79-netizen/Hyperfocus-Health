@@ -1,6 +1,6 @@
 ---
 title: "Terms of use"
-description: "The terms for using the Hyperfocus Health website: general information only, not medical advice, for adults living in Queensland."
+description: "The terms for using the Shamrock ADHD website: general information only, not medical advice, for adults living in Queensland."
 heading: "Terms of use"
 readingTime: "3 min read"
 draft: true
@@ -14,7 +14,7 @@ Last updated: {legal.lastUpdated}.
 
 ## Who we are
 
-This website belongs to Hyperfocus Health ({legalEntity}). Using it means you accept these terms.
+This website belongs to Shamrock ADHD ({legalEntity}). Using it means you accept these terms.
 
 ## General information, not medical advice
 
@@ -49,7 +49,7 @@ We work to keep this website accurate and up to date, but information can change
 
 ## Copyright
 
-The words, design and images on this website belong to Hyperfocus Health, unless stated otherwise. Please don't copy them without asking.
+The words, design and images on this website belong to Shamrock ADHD, unless stated otherwise. Please don't copy them without asking.
 
 ## Contact
 

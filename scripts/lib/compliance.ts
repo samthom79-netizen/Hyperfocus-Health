@@ -55,7 +55,7 @@ const BLOCKERS: { re: RegExp; fix: string; kinds?: ChunkKind[] }[] = [
   { re: /\[TODO\b[^\]]*\]?/i, fix: 'Set the value in src/config/site.ts or the content file.' },
   { re: /DRAFT: pending legal review/i, fix: 'Get the page signed off, then remove `draft: true` from its content file.' },
   { re: /\blocalhost\b|127\.0\.0\.1/i, fix: 'Use the real site URL (site.url).', kinds: ['url', 'text', 'meta', 'jsonld'] },
-  { re: /hyperfocushealth\.example/i, fix: 'Set site.url to the registered domain.', kinds: ['url', 'meta', 'jsonld', 'text'] },
+  { re: /\b[a-z0-9-]+\.example\b/i, fix: 'Set site.url to the registered domain.', kinds: ['url', 'meta', 'jsonld', 'text'] },
 ];
 
 /** Remove the exact 'not suitable for' wording: the one allowed exception. */
