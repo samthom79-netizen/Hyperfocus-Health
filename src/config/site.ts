@@ -37,12 +37,12 @@ export const site = {
   launched: false,
 
   /** Brand */
-  name: 'Hyperfocus Health',
+  name: 'Shamrock ADHD',
   tagline: 'Adult ADHD assessment by video or phone, for Queenslanders',
-  /** TODO: replace with the real domain once registered */
-  url: 'https://hyperfocushealth.example',
-  /** TODO: operating entity (not JIC Global). Sam, 31 Oct 2026: probably trading as Hyperfocus Health; not set up yet. */
-  legalEntity: 'TODO: operating entity name',
+  /** Sam, 6 Dec 2026: shamrockadhd.com. Must be connected to the Cloudflare Pages project before launch. */
+  url: 'https://shamrockadhd.com',
+  /** Operating entity (not JIC Global): Shamrock ADHD is run under Shamrock Doc Pty Ltd (decided Nov 2026). */
+  legalEntity: 'Shamrock Doc Pty Ltd',
   /** Sam, 31 Oct 2026: not needed on the site. Leave empty to hide it; the footer shows it only when set. */
   abn: '',
 

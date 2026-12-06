@@ -1,6 +1,6 @@
 ---
 title: "You're booked in for your pre-assessment review"
-description: "What happens after you book your ADHD assessment with Hyperfocus Health."
+description: "What happens after you book your ADHD assessment with Shamrock ADHD."
 heading: "You're booked in. Here's what happens next."
 readingTime: "1 min read"
 noindex: true

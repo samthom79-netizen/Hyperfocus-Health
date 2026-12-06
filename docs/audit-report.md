@@ -187,10 +187,10 @@ What is clean: no medicine names, brands or classes anywhere (the Schedule 8 wor
 
 #### A5. Nobody can tell which legal entity they are contracting with, or how to reach it
 
-- Pages: every footer "© 2026 [TODO: operating entity name]"; /privacy "The business is [TODO: operating entity name]"; /terms "This website belongs to Hyperfocus Health ([TODO: operating entity name])"; /collection-notice; /contact shows "[TODO: phone number]" and "[TODO: public email]"; /complaints "Email [TODO: public email]".
+- Pages: every footer "© 2026 [TODO: operating entity name]"; /privacy "The business is [TODO: operating entity name]"; /terms "This website belongs to Shamrock ADHD ([TODO: operating entity name])"; /collection-notice; /contact shows "[TODO: phone number]" and "[TODO: public email]"; /complaints "Email [TODO: public email]".
 - Rule: Privacy Act 1988, APP 1.4 (a privacy policy must identify the entity and how to contact it); ACL (identity of the supplier in a consumer contract); CLAUDE.md rule 9.
 - Why it matters: this is a launch blocker, not a cosmetic TODO. The site asks for $425 and a full health history while the policy pages literally say the business name is to be decided. The brief says JIC Global is not a health company, so this is also a decision Sam still has to make (separate entity, ABN, indemnity in that entity's name).
-- Rewrite: once decided, "© 2026 [Entity] Pty Ltd, ABN XX XXX XXX XXX, trading as Hyperfocus Health", with the same entity named in Privacy, Terms and Collection notice, plus the real email and phone.
+- Rewrite: once decided, "© 2026 [Entity] Pty Ltd, ABN XX XXX XXX XXX, trading as Shamrock ADHD", with the same entity named in Privacy, Terms and Collection notice, plus the real email and phone.
 
 #### A6. The Medicare rule is stated as an absolute, and it is wrong as written
 
@@ -255,7 +255,7 @@ What worked: the check is genuinely quick (6 screens, big tap targets, progress 
 
 #### B2. I can't see what the service is called
 
-- Screen: the header on my phone shows a green icon, a "Check eligibility" button and a menu icon. No name. The wordmark is hidden below 400px wide; my phone (and every standard iPhone 12–15, SE, most Androids) is narrower than that. I only learn the name "Hyperfocus Health" from the browser tab or by scrolling to the footer.
+- Screen: the header on my phone shows a green icon, a "Check eligibility" button and a menu icon. No name. The wordmark is hidden below 400px wide; my phone (and every standard iPhone 12–15, SE, most Androids) is narrower than that. I only learn the name "Shamrock ADHD" from the browser tab or by scrolling to the footer.
 - Change: show the stacked wordmark from 360px. If space is the issue, shorten the header button to "Check (60 sec)".
 
 #### B3. "The full cost is shown upfront", but the first screen doesn't show it

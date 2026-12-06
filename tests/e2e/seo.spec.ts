@@ -17,7 +17,7 @@ test.describe('every public page', () => {
       expect(title.length, title).toBeLessThanOrEqual(60);
       expect(description.length, description).toBeGreaterThan(50);
       expect(description.length, description).toBeLessThanOrEqual(155);
-      expect(findBanned(`${title} ${description}`)).toEqual([]);
+      expect(findBanned(`${title} | ${description}`)).toEqual([]);
       seen.push({ path, title, description });
 
       const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
@@ -80,7 +80,7 @@ test('/llms.txt summarises the service, follows the rules and links every area a
   const res = await request.get('/llms.txt');
   expect(res.headers()['content-type']).toContain('text/plain');
   const txt = await res.text();
-  expect(txt).toMatch(/^# Hyperfocus Health/);
+  expect(txt).toMatch(/^# Shamrock ADHD/);
   expect(txt).toContain('$745');
   expect(txt).toContain('$89');
   expect(txt).toContain('In an emergency call 000');

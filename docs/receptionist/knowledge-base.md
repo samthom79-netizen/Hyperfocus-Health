@@ -1,6 +1,6 @@
-# Hyperfocus Health: receptionist knowledge base
+# Shamrock ADHD: receptionist knowledge base
 
-Generated: 2026-10-31
+Generated: 2026-12-06
 
 Built automatically from the website (src/content/*.md and src/config/site.ts) by `npm run kb`.
 Rule: regenerate after any site copy change. Never edit this file by hand: the tests fail if it and the website disagree.
@@ -16,7 +16,7 @@ Anything marked [NOT DECIDED YET] is unknown. The agent says: "I don't know that
 
 ## The basics
 
-- Name: Hyperfocus Health. Adult ADHD assessment by video or phone, for Queenslanders.
+- Name: Shamrock ADHD. Adult ADHD assessment by video or phone, for Queenslanders.
 - Who it is for: adults 18 and over who live in Queensland and will be in Queensland for their appointments. Uncomplicated adult ADHD only.
 - Doctor: Dr Sam Thomas, Specialist GP (FRACGP). Special interest in adult ADHD. He has ADHD himself. One doctor from start to finish.
 - Appointments: by video or phone (the patient chooses) anywhere in Queensland, or in person at Cannonvale Medical Centre, Unit 7/230 Shute Harbour Road, Cannonvale QLD 4802. There is no other clinic.

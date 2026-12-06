@@ -20,7 +20,7 @@ mkdirSync(out, { recursive: true });
 mkdirSync(tmp, { recursive: true });
 
 const SKIP = /^(styleguide|booking-confirmed|demo)/;
-const BRAND = ' | Hyperfocus Health';
+const BRAND = ' | Shamrock ADHD';
 
 function pages(dir) {
   return readdirSync(dir).flatMap((name) => {
@@ -39,7 +39,7 @@ const decode = (s) =>
   s.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 
 const font = (f) => pathToFileURL(join(root, 'node_modules', '@fontsource', f)).href;
-const logo = pathToFileURL(join(root, 'src', 'assets', 'brand', 'logo-icon.png')).href;
+const logo = pathToFileURL(join(root, 'src', 'assets', 'brand', 'logo-icon.svg')).href;
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 const html = (title) => `<!doctype html><html><head><meta charset="utf-8"><style>
@@ -56,7 +56,7 @@ h1{font-family:J;font-weight:800;font-size:${title.length > 42 ? 62 : 72}px;line
 .foot{font-size:30px;color:#E3F6EF}
 .foot b{color:#13C999;font-weight:400}
 </style></head><body><div class="ring"></div>
-<div class="brand"><img src="${logo}" alt="">Hyperfocus&nbsp;<span>Health</span></div>
+<div class="brand"><img src="${logo}" alt=""><div>Shamrock <span>ADHD</span></div></div>
 <h1>${esc(title)}</h1>
 <div class="foot">Adult ADHD assessment by video <b>·</b> Queensland adults 18+</div>
 </body></html>`;

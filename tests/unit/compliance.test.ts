@@ -3,7 +3,7 @@ import { checkHtml, checkText, fails, stripNotSuitable } from '../../scripts/lib
 import { extractChunks, h1Text, mainParagraphs } from '../../scripts/lib/html';
 import { site } from '../../src/config/site';
 
-const page = (body: string, head = '') => `<!doctype html><html><head><title>Test | Hyperfocus Health</title>${head}</head><body><header>h</header><main>${body}</main><footer>In an emergency call 000</footer></body></html>`;
+const page = (body: string, head = '') => `<!doctype html><html><head><title>Test | Shamrock ADHD</title>${head}</head><body><header>h</header><main>${body}</main><footer>In an emergency call 000</footer></body></html>`;
 const cats = (hits: ReturnType<typeof checkHtml>) => hits.filter((h) => h.severity === 'error').map((h) => h.category);
 
 describe('compliance rules', () => {
@@ -51,7 +51,7 @@ describe('compliance rules', () => {
   });
 
   it('launch blockers fail only a launched build', () => {
-    const html = page('<p><span class="todo">[TODO: phone number]</span> DRAFT: pending legal review</p>', '<link rel="canonical" href="https://hyperfocushealth.example/x">');
+    const html = page('<p><span class="todo">[TODO: phone number]</span> DRAFT: pending legal review</p>', '<link rel="canonical" href="https://shamrockadhd.example/x">');
     const hits = checkHtml('p.html', html);
     expect(hits.filter((h) => h.severity === 'blocker').length).toBe(3);
     expect(fails(hits, false)).toBe(false);
@@ -61,7 +61,7 @@ describe('compliance rules', () => {
   });
 
   it('plain-text outputs are checked too', () => {
-    expect(cats(checkText('llms.txt', '# Hyperfocus Health\nLeading ADHD experts.'))).toContain('superlative');
+    expect(cats(checkText('llms.txt', '# Shamrock ADHD\nLeading ADHD experts.'))).toContain('superlative');
   });
 });
 
@@ -70,6 +70,6 @@ describe('html extraction', () => {
     const html = page('<h1>Prices &amp; fees</h1><p>One. Two.</p><ul><li>Item &#39;a&#39;</li></ul>');
     expect(h1Text(html)).toBe('Prices & fees');
     expect(mainParagraphs(html).map((p) => p.text)).toEqual(['One. Two.', "Item 'a'"]);
-    expect(extractChunks(html).find((c) => c.kind === 'title')?.text).toBe('Test | Hyperfocus Health');
+    expect(extractChunks(html).find((c) => c.kind === 'title')?.text).toBe('Test | Shamrock ADHD');
   });
 });

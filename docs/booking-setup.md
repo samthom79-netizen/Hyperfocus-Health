@@ -24,7 +24,7 @@ Commit and push; the preview updates in a few minutes.
 | 6 | Appointment type: Ongoing review | Video, 15 minutes, $89 | Every 3-6 months once stable |
 | 7 | Who can book appointment 1 online | New patients, Queensland only if the platform can ask | Backs up the eligibility check |
 | 8 | Reminder messages | SMS and email, e.g. 48 hours and 2 hours before | Fewer missed appointments |
-| 9 | Confirmation redirect | `https://<your domain>/booking-confirmed` (preview: `https://hyperfocus-health.pages.dev/booking-confirmed`) | Shows the "what happens next" timeline |
+| 9 | Confirmation redirect | `https://shamrockadhd.com/booking-confirmed` (preview until the domain is connected: `https://hyperfocus-health.pages.dev/booking-confirmed`) | Shows the "what happens next" timeline |
 | 10 | Cancellation window | Match `policies.cancellation` in site.ts once decided | The website and platform must say the same thing |
 | 11 | Intake hand-off | Intake link sent automatically after payment | Pathway step 3 |
 | 12 | Payment account | Paid into the operating entity's account (not JIC Global) | Clean books, correct ABN on receipts |
@@ -57,7 +57,7 @@ Commit and push; the preview updates in a few minutes.
 Sam is also considering these two. Neither's current settings screens have been checked.
 
 1. Can I take a private telehealth booking with payment at the time of booking, and a different amount per appointment type ($95 intake review with no appointment slot, $345, $305, $89)? Can appointment 1 be bookable only by patients Dr Sam has invited?
-2. Can these bookings run under my own practice name (Hyperfocus Health), separate from Cannonvale Medical Centre's listing?
+2. Can these bookings run under my own practice name (Shamrock ADHD), separate from Cannonvale Medical Centre's listing?
 3. Can the first appointment require at least 10 days' notice?
 4. After a paid booking, can the patient be redirected to a page on my website?
 5. Does my profile page show patient reviews or star ratings, and can I switch them off? (Our advertising rules ban reviews of clinical care, and we link to this page.)

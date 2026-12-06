@@ -15,8 +15,8 @@ for (const path of PAGES) {
     const text = await page.evaluate(() => {
       const meta = [...document.querySelectorAll('title, meta[name="description"], img[alt]')]
         .map((el) => el.getAttribute('content') ?? el.getAttribute('alt') ?? el.textContent ?? '')
-        .join(' ');
-      return `${document.body.innerText} ${meta}`;
+        .join(' | ');
+      return `${document.body.innerText} | ${meta}`;
     });
     const hits = findBanned(text);
     expect(hits).toEqual([]);
