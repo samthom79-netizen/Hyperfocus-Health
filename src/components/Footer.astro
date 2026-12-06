@@ -5,7 +5,9 @@
  * Privacy, Terms, Cancellations, Complaints and Accessibility.
  * The main nav is repeated here so it is reachable even with JavaScript off.
  */
+import { Image } from 'astro:assets';
 import { site } from '../config/site';
+import { images } from '../config/images';
 import CrisisStrip from './CrisisStrip.astro';
 import Val from './Val.astro';
 
@@ -25,8 +27,10 @@ const linkClass = 'inline-flex min-h-11 items-center text-white underline decora
 
     <div class="mt-8 grid grid-cols-2 gap-x-6 gap-y-8 lg:grid-cols-[1.4fr_1fr_1fr]">
       <div class="col-span-2 space-y-2 lg:col-span-1">
-        <p class="font-display text-[1.1rem] font-extrabold">
-          <span class="text-white">Shamrock</span> <span class="text-accent">ADHD</span>
+        <p class="flex items-center gap-[10px]">
+          <!-- Sam's logo turned all-white for the dark footer (its navy heartbeat line would vanish on teal). -->
+          <Image src={images.logoIcon.src} alt="" width={36} height={36} densities={[1, 2]} class="size-[36px] brightness-0 invert" />
+          <Image src={images.wordmark.src} alt={site.name} height={16} densities={[1, 2, 3]} class="block h-[16px] w-auto brightness-0 invert" />
         </p>
         <p class="font-bold">{site.eligibility.state} adults {site.eligibility.minAge}+ only.</p>
         <p>

@@ -39,7 +39,8 @@ const decode = (s) =>
   s.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 
 const font = (f) => pathToFileURL(join(root, 'node_modules', '@fontsource', f)).href;
-const logo = pathToFileURL(join(root, 'src', 'assets', 'brand', 'logo-icon.svg')).href;
+const logo = pathToFileURL(join(root, 'src', 'assets', 'brand', 'logo-icon.png')).href;
+const word = pathToFileURL(join(root, 'src', 'assets', 'brand', 'wordmark.png')).href;
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 const html = (title) => `<!doctype html><html><head><meta charset="utf-8"><style>
@@ -50,13 +51,14 @@ const html = (title) => `<!doctype html><html><head><meta charset="utf-8"><style
 body{width:1200px;height:630px;background:#08343F;color:#fff;font-family:A;padding:64px 72px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
 .ring{position:absolute;right:-250px;top:-250px;width:560px;height:560px;border-radius:50%;border:60px solid #13C999;opacity:.16}
 .brand{display:flex;align-items:center;gap:18px;font-family:J;font-weight:800;font-size:40px}
-.brand img{width:64px;height:64px}
+.brand img{width:64px;height:64px;filter:brightness(0) invert(1)}
+.brand .word{width:auto;height:30px;filter:brightness(0) invert(1)}
 .brand span{color:#13C999}
 h1{font-family:J;font-weight:800;font-size:${title.length > 42 ? 62 : 72}px;line-height:1.1;max-width:1000px;letter-spacing:-.01em}
 .foot{font-size:30px;color:#E3F6EF}
 .foot b{color:#13C999;font-weight:400}
 </style></head><body><div class="ring"></div>
-<div class="brand"><img src="${logo}" alt=""><div>Shamrock <span>ADHD</span></div></div>
+<div class="brand"><img src="${logo}" alt=""><img class="word" src="${word}" alt="Shamrock ADHD"></div>
 <h1>${esc(title)}</h1>
 <div class="foot">Adult ADHD assessment by video <b>·</b> Queensland adults 18+</div>
 </body></html>`;

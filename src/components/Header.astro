@@ -24,19 +24,17 @@ const isCurrent = (href: string) => path === href;
 <header class="sticky top-0 z-40 border-b border-line bg-bg/95 backdrop-blur supports-[backdrop-filter]:bg-bg/85">
   <div class="mx-auto flex h-[68px] w-full max-w-6xl items-center gap-[6px] px-4 sm:gap-[10px] sm:px-6">
     <a href="/" class="-ml-[4px] mr-auto flex min-h-[44px] shrink-0 items-center gap-[8px] px-[4px] no-underline" aria-label={`${site.name}, home`}>
-      <Image src={images.logoIcon.src} alt="" width={40} height={40} densities={[1, 2]} class="size-[36px] sm:size-[40px]" />
+      <Image src={images.logoIcon.src} alt="" width={40} height={40} densities={[1, 2]} class="size-[32px] min-[400px]:size-[36px] sm:size-[40px]" />
       <!--
-        Wordmark drawn as SVG text: it's a logotype, so brand mint is used as in the logo
-        file (WCAG 1.4.3 exempts logotypes; as SVG it isn't flagged by contrast checkers).
+        Wordmark: images cut from Sam's logo file (scripts/make-logo-assets.mjs).
         Stacked below 520px (from 360px wide), one line above. The link's aria-label carries the name.
       -->
-      <span class="hidden min-[360px]:block" aria-hidden="true">
-        <svg class="block h-[30px] w-auto min-[400px]:h-[34px] min-[520px]:hidden" viewBox="0 0 510 212" role="presentation" focusable="false">
-          <text font-family="Plus Jakarta Sans" font-weight="800" font-size="100"><tspan x="0" y="84" class="fill-primary">Shamrock</tspan> <tspan x="0" y="189" class="fill-accent">ADHD</tspan></text>
-        </svg>
-        <svg class="hidden h-[17px] w-auto min-[520px]:block sm:h-[20px]" viewBox="0 0 832 106" role="presentation" focusable="false">
-          <text x="0" y="82" font-family="Plus Jakarta Sans" font-weight="800" font-size="100"><tspan class="fill-primary">Shamrock</tspan> <tspan x="532" class="fill-accent">ADHD</tspan></text>
-        </svg>
+      <span class="hidden flex-col items-start gap-[3px] min-[360px]:flex min-[520px]:hidden" aria-hidden="true">
+        <Image src={images.wordmarkShamrock.src} alt="" height={14} densities={[1, 2, 3]} class="block h-[10px] w-auto min-[400px]:h-[14px]" />
+        <Image src={images.wordmarkAdhd.src} alt="" height={14} densities={[1, 2, 3]} class="block h-[10px] w-auto min-[400px]:h-[14px]" />
+      </span>
+      <span class="hidden min-[520px]:block" aria-hidden="true">
+        <Image src={images.wordmark.src} alt="" height={18} densities={[1, 2, 3]} class="block h-[16px] w-auto sm:h-[18px]" />
       </span>
     </a>
 

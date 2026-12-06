@@ -40,7 +40,7 @@ Don't use `max`: Claude Code's own docs say it shows diminishing returns and can
 
 ### Brand
 - Name: Shamrock ADHD (shortlist alternative: Refocus ADHD). [TODO: IP Australia trademark search; .com.au domain needs the operating entity's ABN.]
-- Logo (6 Dec 2026): three heart-shaped mint leaves on a dark teal stem (src/assets/brand/logo-icon.svg), wordmark "Shamrock ADHD" in Plus Jakarta Sans ExtraBold: "Shamrock" dark teal #08343F, "ADHD" mint #13C999. Old Hyperfocus Health arrows logo retired.
+- Logo (Sam, 6 Dec 2026): green-mint shamrock outline with a heartbeat line through it; wordmark "SHAMROCK" (light) "ADHD" (bold), navy #10203A. Master file src/assets/brand/logo-original.png. Old Hyperfocus Health arrows logo retired.
 - Domain: shamrockadhd.com (Sam, 6 Dec 2026).
 
 ### Service scope

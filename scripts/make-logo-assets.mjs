@@ -1,69 +1,64 @@
 /**
- * Makes every brand image from the master icon src/assets/brand/logo-icon.svg
- * (three mint shamrock leaves on a dark teal stem):
- *  - src/assets/brand/logo-icon.png  (icon only, transparent background, 256px)
- *  - public/favicon.svg              (copy of the master icon, sharp at any size)
+ * Makes every brand image from Sam's logo file src/assets/brand/logo-original.png
+ * (shamrock outline with a heartbeat line, then "SHAMROCK ADHD" in navy;
+ * transparent background, 958 x 195). Supplied by Sam, 6 Dec 2026.
+ *
+ *  - src/assets/brand/logo-icon.png  (shamrock icon only, transparent, 256px square)
+ *  - src/assets/brand/wordmark.png   ("SHAMROCK ADHD" only, transparent, navy)
+ *  - src/assets/brand/wordmark-shamrock.png, wordmark-adhd.png (each word, for the stacked phone header)
  *  - public/favicon.png              (48px)
  *  - public/apple-touch-icon.png     (180px, on white, as iOS expects)
- *  - public/images/logo.png          (1024px full logo: icon above the "Shamrock ADHD" wordmark)
+ *  - public/images/logo.png          (full logo, used in structured data)
  *
- * The header shows the icon next to the wordmark set as SVG text, which stays
- * sharp at any size and is readable by screen readers and search engines.
+ * If Sam supplies a new logo with a different layout, check the two crop boxes below.
  *
  * Run: node scripts/make-logo-assets.mjs
  */
-import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
-import { chromium } from 'playwright';
 
 const root = new URL('..', import.meta.url).pathname;
-const ICON = join(root, 'src', 'assets', 'brand', 'logo-icon.svg');
-const svg = readFileSync(ICON);
+const brand = join(root, 'src', 'assets', 'brand');
+const LOGO = join(brand, 'logo-original.png');
 
-const raster = (size) => sharp(svg, { density: Math.ceil((72 * size) / 256) * 2 }).resize(size, size, {
-  fit: 'contain',
-  background: { r: 0, g: 0, b: 0, alpha: 0 },
-});
+// Crop boxes measured from logo-original.png (pixels).
+const ICON = { left: 14, top: 14, width: 166, height: 166 };
+const WORDMARK = { left: 188, top: 64, width: 756, height: 68 };
+// The two words on their own, for the stacked header on narrow phones.
+const WORD_1 = { left: 188, top: 64, width: 482, height: 68 }; // SHAMROCK
+const WORD_2 = { left: 680, top: 64, width: 264, height: 68 }; // ADHD
 
-mkdirSync(join(root, 'src', 'assets', 'brand'), { recursive: true });
-await raster(256).png().toFile(join(root, 'src', 'assets', 'brand', 'logo-icon.png'));
-await raster(48).png().toFile(join(root, 'public', 'favicon.png'));
-copyFileSync(ICON, join(root, 'public', 'favicon.svg'));
+const transparent = { r: 0, g: 0, b: 0, alpha: 0 };
 
-const touch = await raster(148).png().toBuffer();
-await sharp(touch)
+mkdirSync(brand, { recursive: true });
+// Extract first, then trim in a second pass (sharp runs trim before extract in one pipeline).
+const cut = (box) => sharp(LOGO).extract(box).png().toBuffer().then((b) => sharp(b).trim().png().toBuffer());
+const icon = await cut(ICON);
+
+await sharp(icon)
+  .resize(256, 256, { fit: 'contain', background: transparent, kernel: 'lanczos3' })
+  .png()
+  .toFile(join(brand, 'logo-icon.png'));
+
+await sharp(await cut(WORDMARK)).toFile(join(brand, 'wordmark.png'));
+await sharp(await cut(WORD_1)).toFile(join(brand, 'wordmark-shamrock.png'));
+await sharp(await cut(WORD_2)).toFile(join(brand, 'wordmark-adhd.png'));
+
+await sharp(icon)
+  .resize(48, 48, { fit: 'contain', background: transparent })
+  .png()
+  .toFile(join(root, 'public', 'favicon.png'));
+
+await sharp(icon)
+  .resize(148, 148, { fit: 'contain', background: { r: 255, g: 255, b: 255, alpha: 1 } })
   .extend({ top: 16, bottom: 16, left: 16, right: 16, background: '#FFFFFF' })
   .flatten({ background: '#FFFFFF' })
   .png()
   .toFile(join(root, 'public', 'apple-touch-icon.png'));
 
-// Full logo: needs the brand font, so draw it in a browser.
-const font = pathToFileURL(
-  join(root, 'node_modules', '@fontsource', 'plus-jakarta-sans', 'files', 'plus-jakarta-sans-latin-800-normal.woff2'),
-).href;
-const tmp = join(root, 'node_modules', '.logo-tmp');
-mkdirSync(tmp, { recursive: true });
-const page = join(tmp, 'logo.html');
-writeFileSync(
-  page,
-  `<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face{font-family:J;font-weight:800;src:url(${font})}
-*{margin:0}
-body{width:1024px;height:1024px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;font-family:J;font-weight:800}
-img{width:520px;height:520px}
-p{font-size:112px;line-height:1;letter-spacing:-.01em}
-.a{color:#08343F}.b{color:#13C999}
-</style></head><body><img src="${pathToFileURL(ICON).href}" alt=""><p><span class="a">Shamrock</span> <span class="b">ADHD</span></p></body></html>`,
-);
-const browser = await chromium.launch();
-const tab = await browser.newPage({ viewport: { width: 1024, height: 1024 } });
-await tab.goto(pathToFileURL(page).href);
-await tab.evaluate(() => document.fonts.ready);
-await tab.screenshot({ path: join(root, 'public', 'images', 'logo.png') });
-await browser.close();
+copyFileSync(LOGO, join(root, 'public', 'images', 'logo.png'));
 
 console.log(
-  'Wrote src/assets/brand/logo-icon.png, public/favicon.svg, public/favicon.png, public/apple-touch-icon.png, public/images/logo.png',
+  'Wrote src/assets/brand/logo-icon.png, wordmark.png, wordmark-shamrock.png, wordmark-adhd.png, public/favicon.png, public/apple-touch-icon.png, public/images/logo.png',
 );
